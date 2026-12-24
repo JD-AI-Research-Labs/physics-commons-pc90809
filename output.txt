@@ -1,0 +1,4 @@
+b(0) = 1, b(3/10) = -39734879/1128850000
+polynomial 1 minimum checked coefficient 13426773/102400000
+polynomial 2 minimum checked coefficient 2316389553605669/343597383680000000
+polynomial 3 minimum checked coefficient 241/4000
